@@ -1,0 +1,9 @@
+{
+  "tripType": "beach",
+  "days": 7,
+  "tempMinC": 22,
+  "tempMaxC": 31,
+  "rainChancePct": 20,
+  "laundry": false,
+  "carryOnOnly": true
+}
